@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>دخول خاص 🔐</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="lock-page">
+
+<div class="lock-box">
+    <h2>دخول خاص ❤️</h2>
+    <p>اكتبي الكلمة السرية</p>
+
+    <input type="password" id="password" placeholder="الكلمة السرية">
+    <button onclick="checkPassword()">دخول</button>
+
+    <p id="error"></p>
+</div>
+
+<script>
+function checkPassword(){
+    const pass = document.getElementById("password").value;
+    const error = document.getElementById("error");
+
+    if(pass === "اسم_بينكم"){
+        window.location.href = "index.html";
+    } else {
+        error.innerText = "غلط 😢 جربي تاني";
+    }
+}
+</script>
+<script>
+function checkPassword(){
+    const pass = document.getElementById("password").value;
+    const error = document.getElementById("error");
+
+    if(pass === "اسم_بينكم"){
+        window.location.href = "index.html";
+    } else {
+        error.innerText = "غلط 😢 جربي تاني";
+    }
+}
+
+function togglePassword(){
+    const input = document.getElementById("password");
+    input.type = input.type === "password" ? "text" : "password";
+}
+</script>
+
+</body>
+</html>
